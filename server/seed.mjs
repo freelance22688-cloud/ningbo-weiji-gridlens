@@ -1,0 +1,131 @@
+export const deviceSeed = [
+  {
+    kind: 'terminal', id: 'DTU-CN-001', name: '1 号主变进线', project: 'cn', projectName: '城南 110 kV 变电站', area: '一楼高压室',
+    status: 'normal', network: '4G', protocol: 'MQTT', voltage: 400.2, current: 128.4, quality: 'GOOD',
+    lastReport: '22:01:28', collectedAt: '2026-12-08 22:01:27', receivedAt: '2026-12-08 22:01:28', firmware: 'v2.4.1', signal: '良好 · 23 ms',
+    voltageThd: 2.1, currentThd: 3.2, dominantHarmonic: '5 次', harmonicEvents: 1,
+  },
+  {
+    kind: 'terminal', id: 'DTU-CN-002', name: '2 号馈线', project: 'cn', projectName: '城南 110 kV 变电站', area: '低压配电房',
+    status: 'warning', network: 'WiFi', protocol: 'TCP', voltage: 398.7, current: 82.6, quality: 'GOOD',
+    lastReport: '22:01:24', collectedAt: '2026-12-08 22:01:23', receivedAt: '2026-12-08 22:01:24', firmware: 'v2.3.8', signal: '良好 · 38 ms',
+    voltageThd: 2.6, currentThd: 3.4, dominantHarmonic: '5 次', harmonicEvents: 1,
+  },
+  {
+    kind: 'terminal', id: 'DTU-CN-003', name: '电容补偿柜', project: 'cn', projectName: '城南 110 kV 变电站', area: '低压配电房',
+    status: 'normal', network: 'NB-IoT', protocol: 'MQTT', voltage: 401.1, current: 72.5, quality: 'GOOD',
+    lastReport: '22:01:27', collectedAt: '2026-12-08 22:01:26', receivedAt: '2026-12-08 22:01:27', firmware: 'v2.4.1', signal: '良好 · 31 ms',
+    voltageThd: 1.8, currentThd: 2.7, dominantHarmonic: '3 次', harmonicEvents: 0,
+  },
+  {
+    kind: 'terminal', id: 'DTU-CN-004', name: '动力馈线', project: 'cn', projectName: '城南 110 kV 变电站', area: '动力馈线柜',
+    status: 'warning', network: '4G', protocol: 'TCP', voltage: 400.5, current: 104.8, quality: 'GOOD',
+    lastReport: '22:01:26', collectedAt: '2026-12-08 22:01:25', receivedAt: '2026-12-08 22:01:26', firmware: 'v2.2.9', signal: '良好 · 42 ms',
+    voltageThd: 3.2, currentThd: 4.0, dominantHarmonic: '5 次', harmonicEvents: 2,
+  },
+  {
+    kind: 'terminal', id: 'DTU-EAST-001', name: '生产线总进线', project: 'east', projectName: '城东智能制造园', area: '总配电室',
+    status: 'normal', network: 'WiFi', protocol: 'HTTPS', voltage: 402.4, current: 182.6, quality: 'GOOD',
+    lastReport: '22:01:25', collectedAt: '2026-12-08 22:01:24', receivedAt: '2026-12-08 22:01:25', firmware: 'v3.1.0', signal: '良好 · 28 ms',
+    voltageThd: 2.6, currentThd: 3.8, dominantHarmonic: '7 次', harmonicEvents: 1,
+  },
+  {
+    kind: 'terminal', id: 'DTU-EAST-002', name: '空压机回路', project: 'east', projectName: '城东智能制造园', area: '动力站房',
+    status: 'normal', network: 'GPRS', protocol: 'TCP', voltage: 399.1, current: 88.2, quality: 'GOOD',
+    lastReport: '21:47:03', collectedAt: '2026-12-08 21:47:02', receivedAt: '2026-12-08 21:47:03', firmware: 'v1.9.6', signal: '良好 · 52 ms',
+    voltageThd: 2.4, currentThd: 3.0, dominantHarmonic: '5 次', harmonicEvents: 0,
+  },
+  {
+    kind: 'terminal', id: 'DTU-EAST-003', name: '焊装一线', project: 'east', projectName: '城东智能制造园', area: '焊装车间',
+    status: 'warning', network: '4G', protocol: 'MQTT', voltage: 397.6, current: 116.7, quality: 'GOOD',
+    lastReport: '22:00:58', collectedAt: '2026-12-08 22:00:57', receivedAt: '2026-12-08 22:00:58', firmware: 'v2.4.0', signal: '良好 · 48 ms',
+    voltageThd: 2.5, currentThd: 3.1, dominantHarmonic: '5 次', harmonicEvents: 1,
+  },
+  {
+    kind: 'terminal', id: 'DTU-WEST-001', name: '冷站配电柜', project: 'west', projectName: '西区数据中心', area: '制冷站',
+    status: 'normal', network: 'WiFi', protocol: 'MQTT', voltage: 401.8, current: 138.9, quality: 'GOOD',
+    lastReport: '22:01:28', collectedAt: '2026-12-08 22:01:27', receivedAt: '2026-12-08 22:01:28', firmware: 'v2.4.1', signal: '良好 · 19 ms',
+    voltageThd: 1.9, currentThd: 2.5, dominantHarmonic: '3 次', harmonicEvents: 0,
+  },
+  {
+    kind: 'terminal', id: 'DTU-WEST-002', name: 'UPS 输出柜', project: 'west', projectName: '西区数据中心', area: 'A 栋机房',
+    status: 'normal', network: '4G', protocol: 'HTTPS', voltage: 400.9, current: 102.3, quality: 'GOOD',
+    lastReport: '22:01:26', collectedAt: '2026-12-08 22:01:25', receivedAt: '2026-12-08 22:01:26', firmware: 'v3.0.4', signal: '良好 · 35 ms',
+    voltageThd: 2.3, currentThd: 3.1, dominantHarmonic: '5 次', harmonicEvents: 1,
+  },
+  {
+    kind: 'meter', id: 'MTR-CN-005', name: '三相谐波电能表', model: 'HPM-3P · 0.5S 级', project: 'cn', projectName: '城南 110 kV 变电站', area: '低压配电房 / 1 号进线柜',
+    status: 'normal', network: '4G', protocol: 'MQTT', voltage: 230.4, current: 86.2, quality: 'GOOD',
+    voltageThd: 2.4, currentThd: 4.1, dominantHarmonic: '5 次', harmonicEvents: 2,
+    lastReport: '22:01:28', collectedAt: '2026-12-08 22:01:27', receivedAt: '2026-12-08 22:01:28', firmware: 'v1.6.2', signal: '良好 · 26 ms',
+  },
+  {
+    kind: 'singleMeter', id: 'MTR-CN-009', name: '单相谐波电能表', model: 'HPM-1P · 0.5S 级', project: 'cn', projectName: '城南 110 kV 变电站', area: '低压配电房 / 商铺配电箱',
+    status: 'normal', network: 'NB-IoT', protocol: 'MQTT', voltage: 229.9, current: 18.7, quality: 'GOOD',
+    voltageThd: 2.2, currentThd: 3.6, dominantHarmonic: '3 次', harmonicEvents: 1,
+    lastReport: '22:01:27', collectedAt: '2026-12-08 22:01:26', receivedAt: '2026-12-08 22:01:27', firmware: 'v1.2.0', signal: '良好 · 46 ms',
+  },
+  {
+    kind: 'breaker', id: 'BRK-CN-006', name: '电源断路智控器', model: 'IoT-MCCB · 3P+N', switchPosition: '合闸', tripCount: 0, project: 'cn', projectName: '城南 110 kV 变电站', area: '低压配电房 / 动力馈线柜',
+    status: 'normal', network: 'WiFi', protocol: 'TCP', voltage: 400.1, current: 63.8, quality: 'GOOD',
+    voltageThd: 3.2, currentThd: 5.4, dominantHarmonic: '5 次', harmonicEvents: 2,
+    lastReport: '22:01:26', collectedAt: '2026-12-08 22:01:25', receivedAt: '2026-12-08 22:01:26', firmware: 'v2.2.1', signal: '良好 · 31 ms',
+  },
+  {
+    kind: 'switch', id: 'SW-CN-007', name: '智能插座', model: 'SP-16A · 带计量', switchPosition: '合闸', project: 'cn', projectName: '城南 110 kV 变电站', area: '监控机房 / 维护电源回路',
+    status: 'normal', network: 'NB-IoT', protocol: 'MQTT', voltage: 229.8, current: 5.6, quality: 'GOOD',
+    voltageThd: 1.6, currentThd: 2.4, dominantHarmonic: '3 次', harmonicEvents: 0,
+    lastReport: '22:01:27', collectedAt: '2026-12-08 22:01:26', receivedAt: '2026-12-08 22:01:27', firmware: 'v1.3.0', signal: '良好 · 44 ms',
+  },
+  {
+    kind: 'charger', id: 'EV-CN-008', name: '充电桩', model: 'AC-7kW · 单枪', chargeState: '充电中', project: 'cn', projectName: '城南 110 kV 变电站', area: '停车场 / 2 号充电位',
+    status: 'warning', network: '4G', protocol: 'HTTPS', voltage: 228.6, current: 31.5, quality: 'GOOD',
+    voltageThd: 3.8, currentThd: 6.6, dominantHarmonic: '5 次', harmonicEvents: 3,
+    lastReport: '22:01:25', collectedAt: '2026-12-08 22:01:24', receivedAt: '2026-12-08 22:01:25', firmware: 'v1.8.4', signal: '良好 · 38 ms',
+  },
+]
+
+export const alarmSeed = [
+  {
+    id: 'AL-20261208-001', title: '电压谐波指标轻微越限', deviceId: 'DTU-CN-004', project: 'cn', severity: 'warning', status: 'active',
+    value: '3.2‰', trigger: { operator: '>=', value: 3, unit: '‰', durationMinutes: 2 }, startedAt: '2026-12-08 21:54:32',
+    description: '动力馈线电压谐波指标出现轻微波动，整体运行保持稳定，可通过智能决策进行干预。',
+    recommendation: '建议启用智能决策，自动调整监测参数并观察指标回落。',
+  },
+  {
+    id: 'AL-20261208-002', title: '电流谐波指标轻微波动', deviceId: 'DTU-EAST-003', project: 'east', severity: 'notice', status: 'active',
+    value: '3.1‰', trigger: { operator: '>=', value: 3, unit: '‰', durationMinutes: 2 }, startedAt: '2026-12-08 21:58:10',
+    description: '焊装一线电流谐波指标出现短时小幅波动，当前供电与负载运行平稳。',
+    recommendation: '保持观察，必要时通过智能决策进行温和调节。',
+  },
+  {
+    id: 'AL-20261208-003', title: '电压电流数据短时延迟', deviceId: 'DTU-EAST-002', project: 'east', severity: 'notice', status: 'resolved',
+    value: '短时延迟 2 秒', trigger: { operator: '>=', value: 5, unit: '秒', durationMinutes: 0 }, startedAt: '2026-12-08 21:47:03',
+    acknowledgedAt: '2026-12-08 21:47:04', acknowledgedBy: '智能决策', resolvedAt: '2026-12-08 21:47:05', resolvedBy: '智能决策',
+    resolutionNote: '通信参数已自动优化，数据恢复连续上报。',
+    description: '终端出现短时数据延迟，智能决策已完成干预并恢复稳定。',
+    recommendation: '保留事件记录，继续观察通信质量。',
+  },
+  {
+    id: 'AL-20261208-004', title: '电流有效值轻微波动', deviceId: 'DTU-CN-002', project: 'cn', severity: 'notice', status: 'active',
+    value: '82.6 A', trigger: { operator: '>=', value: 80, unit: 'A', durationMinutes: 1 }, startedAt: '2026-12-08 22:00:12',
+    description: '2 号馈线电流出现小幅波动，当前仍处于可控范围，可通过智能干预保持平稳。',
+    recommendation: '建议通过智能决策微调运行参数，并持续观察趋势。',
+  },
+  {
+    id: 'AL-20261208-005', title: '电压谐波异常提示', deviceId: 'DTU-CN-004', project: 'cn', severity: 'notice', status: 'resolved',
+    value: '2.6‰', trigger: { operator: '>=', value: 2.5, unit: '‰', durationMinutes: 5 }, startedAt: '2026-12-08 18:20:05',
+    acknowledgedAt: '2026-12-08 18:22:00', acknowledgedBy: '历史值班员', resolvedAt: '2026-12-08 19:05:00', resolvedBy: '历史值班员',
+    resolutionNote: '谐波频谱与补偿状态核查完成，历史事件已关闭。',
+    description: '历史提示：电压谐波畸变率达到提示条件，核查后事件关闭。',
+    recommendation: '保留事件用于谐波趋势分析，无需继续处理。',
+  },
+  {
+    id: 'AL-20261208-006', title: '电流谐波异常提示', deviceId: 'DTU-WEST-001', project: 'west', severity: 'notice', status: 'resolved',
+    value: '2.4‰', trigger: { operator: '>=', value: 2, unit: '‰', durationMinutes: 10 }, startedAt: '2026-12-08 16:10:00',
+    acknowledgedAt: '2026-12-08 16:12:00', acknowledgedBy: '历史值班员', resolvedAt: '2026-12-08 17:00:00', resolvedBy: '历史值班员',
+    resolutionNote: '电流谐波记录核查完成，历史事件已关闭。',
+    description: '历史提示：电流谐波畸变率达到提示条件，核查后事件关闭。',
+    recommendation: '核对谐波频谱与数据质量，无需继续处理。',
+  },
+]

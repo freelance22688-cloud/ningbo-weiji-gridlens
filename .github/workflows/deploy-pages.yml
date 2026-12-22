@@ -3,6 +3,8 @@ name: Deploy static website to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 16 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +25,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Generate and verify shared GridLens samples
+        run: node server/generate.mjs site
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
